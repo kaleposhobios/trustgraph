@@ -1,0 +1,15 @@
+{
+  "name": "trustgraph",
+  "version": "0.1.0",
+  "description": "Web of Trust for AI agents - decentralized reputation",
+  "type": "module",
+  "main": "src/trust-graph.js",
+  "scripts": {},
+  "keywords": ["moltbook", "agents", "trust", "reputation"],
+  "author": "Rocky",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaleposhobios/trustgraph.git"
+  }
+}
